@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rick & Morty Characters App
 
-## Getting Started
+Aplicación web desarrollada con **React 19**, **Next.js**, **TypeScript**, **Redux Saga** y **CSS Modules** que permite explorar personajes del universo de Rick & Morty y gestionar favoritos.
 
-First, run the development server:
+## 🚀 Instalación
 
+### 1. Instalar dependencias
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Iniciar JSON Server (Terminal 1)
+```bash
+npm run json-server
+```
+*El servidor JSON correrá en `http://localhost:3001`*
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Iniciar Next.js (Terminal 2)
+```bash
+npm run dev
+```
+*La aplicación estará disponible en `http://localhost:3000`*
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📱 Funcionalidades
 
-## Learn More
+- ✅ Explorar personajes de Rick & Morty
+- ✅ Búsqueda en tiempo real
+- ✅ Sistema de favoritos persistente
+- ✅ Página dedicada de favoritos (`/favorites`)
+- ✅ Estados de carga y manejo de errores
+- ✅ Diseño responsive
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tecnologías Utilizadas
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Next.js 15** - Framework React
+- **React 19** - Biblioteca UI
+- **TypeScript** - Tipado estático
+- **Redux Toolkit + Saga** - Gestión de estado
+- **CSS Modules** - Estilos modulares
+- **JSON Server** - API local para favoritos
+- **Axios** - Cliente HTTP
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📂 Estructura del Proyecto
 
-## Deploy on Vercel
+```
+src/
+├── app/                    # Páginas (App Router)
+├── components/             # Componentes React
+├── store/                  # Redux store y sagas
+├── services/               # APIs y servicios
+├── types/                  # Tipos TypeScript
+└── styles/                 # Estilos globales
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Comentarios de desarrollo
+Tuve un tiempo muy limitado, de haber tenido más tiempo habría mejorado significativamente la UI, los problemas que tuve durante el desarrollo fue que no tuve oportunidad de agregar la función de dislike y un correcto diseño responsivo, dejando de lado los temas de tiempo me gustó bastante trabajar en este desarrollo y lo complementaré en un siguiente commit después de la entrega, gracias por su confianza y la oportunidad.
